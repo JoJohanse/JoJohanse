@@ -10,6 +10,9 @@
 
 ### 🔭 我在做什么
 
+- **🧠 [hermes-kairos](https://github.com/JoJohanse/hermes-kairos)** — 主动性对话运行时：让 agent 主动*开启*对话，而不只是应答
+  `TypeScript · Node.js · 零运行时依赖 · vitest`
+  以 [hermes-agent](https://github.com/NousResearch/hermes-agent) 原生插件形态交付：两段式门控（守卫规则 → 确定性评分 → LLM SKIP 否决）+ 与对话事件联动的情绪引擎，决定 agent 何时主动开口。双语 README（English / 中文）。
 - **📈 [EmoQunt](https://github.com/JoJohanse/EmoQunt)** — 情感驱动的 A 股 / 美股量化回测平台（77 commits，⭐最多）
   `Python · FastAPI · backtrader · Vue3 + TS · ECharts · LangGraph`
   双市场成本模型、情绪过滤策略（防未来函数）、策略对比 / 因子分析、Vue3 SPA + Jinja2 双前端、AI 投资助手（ReAct + SSE）。
@@ -49,6 +52,7 @@
 
 | 项目 | 一句话 | 语言 |
 | --- | --- | --- |
+| [hermes-kairos](https://github.com/JoJohanse/hermes-kairos) | 主动性对话内核 + hermes-agent 插件：让 agent 先开口 | TypeScript |
 | [EmoQunt](https://github.com/JoJohanse/EmoQunt) | 舆情 + 回测 + 因子 + AI 助手的一站式 Web 量化平台 | Python |
 | [VisionRouter](https://github.com/JoJohanse/VisionRouter) | 纯文本模型的外挂“眼睛”，跨供应商图文代理 | JavaScript |
 | [mimo-vision-router](https://github.com/JoJohanse/mimo-vision-router) | mimo 版图文路由：看图 → 转文字 → 转发 | PowerShell |

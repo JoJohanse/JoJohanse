@@ -10,6 +10,9 @@
 
 ### 🔭 What I'm building
 
+- **🧠 [hermes-kairos](https://github.com/JoJohanse/hermes-kairos)** — a proactive-conversation runtime: an agent that *starts* conversations instead of only answering
+  `TypeScript · Node.js · zero runtime deps · vitest`
+  Ships as a native [hermes-agent](https://github.com/NousResearch/hermes-agent) plugin: a two-stage gate (guardrails → deterministic score → LLM with SKIP veto) and an emotion engine coupled to conversation events decide *when* the agent should reach out first. Bilingual README (EN / 中文).
 - **📈 [EmoQunt](https://github.com/JoJohanse/EmoQunt)** — sentiment-driven backtesting platform for A-shares / US stocks (77 commits, ⭐ most-starred)
   `Python · FastAPI · backtrader · Vue3 + TS · ECharts · LangGraph`
   Dual-market cost models, sentiment-filtered strategies (no look-ahead), strategy comparison / factor analysis, Vue3 SPA + Jinja2 dual frontends, and an AI investment assistant (ReAct + SSE).
@@ -49,6 +52,7 @@
 
 | Project | In one line | Language |
 | --- | --- | --- |
+| [hermes-kairos](https://github.com/JoJohanse/hermes-kairos) | Proactive-conversation kernel + hermes-agent plugin: agents that start conversations first | TypeScript |
 | [EmoQunt](https://github.com/JoJohanse/EmoQunt) | All-in-one web quant platform: sentiment + backtest + factors + AI assistant | Python |
 | [VisionRouter](https://github.com/JoJohanse/VisionRouter) | An add-on "pair of eyes" for text-only models, cross-provider image-text proxy | JavaScript |
 | [mimo-vision-router](https://github.com/JoJohanse/mimo-vision-router) | mimo image routing: see image → turn into text → forward | PowerShell |

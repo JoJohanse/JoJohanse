@@ -10,6 +10,9 @@
 
 ### 🔭 我在做什么
 
+- **⏱️ [agent-time-estimate](https://github.com/JoJohanse/agent-time-estimate)** — 为 AI Agent 任务估算「agent 耗时」而非「人日」
+  `Python · 零第三方依赖`
+  单一分布模型统一刻画墙钟时间、token 成本与人工审批闸门：LLM 推理、工具延迟、重试长尾与上下文压缩都汇入同一份估算；支持带多 worker 资源约束的 DAG 任务图；输出 P50 / P90 / P95 与 token 成本。
 - **🧠 [hermes-kairos](https://github.com/JoJohanse/hermes-kairos)** — 主动性对话运行时：让 agent 主动*开启*对话，而不只是应答
   `TypeScript · Node.js · 零运行时依赖 · vitest`
   以 [hermes-agent](https://github.com/NousResearch/hermes-agent) 原生插件形态交付：两段式门控（守卫规则 → 确定性评分 → LLM SKIP 否决）+ 与对话事件联动的情绪引擎，决定 agent 何时主动开口。双语 README（English / 中文）。
@@ -52,6 +55,7 @@
 
 | 项目 | 一句话 | 语言 |
 | --- | --- | --- |
+| [agent-time-estimate](https://github.com/JoJohanse/agent-time-estimate) | 按「agent 耗时」而非「人日」估算 agent 工作：墙钟 P50/P90/P95 + token 成本 | Python |
 | [hermes-kairos](https://github.com/JoJohanse/hermes-kairos) | 主动性对话内核 + hermes-agent 插件：让 agent 先开口 | TypeScript |
 | [EmoQunt](https://github.com/JoJohanse/EmoQunt) | 舆情 + 回测 + 因子 + AI 助手的一站式 Web 量化平台 | Python |
 | [VisionRouter](https://github.com/JoJohanse/VisionRouter) | 纯文本模型的外挂“眼睛”，跨供应商图文代理 | JavaScript |

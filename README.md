@@ -10,6 +10,9 @@
 
 ### 🔭 What I'm building
 
+- **⏱️ [agent-time-estimate](https://github.com/JoJohanse/agent-time-estimate)** — estimate agent-hours instead of person-days for AI-agent tasks
+  `Python · zero third-party deps`
+  One distribution model covering wall-clock time, token cost and human approval gates: LLM inference, tool latency, retry tails and compaction all feed the same estimate; DAG task graphs with multi-worker resource constraints; outputs P50 / P90 / P95 plus token cost.
 - **🧠 [hermes-kairos](https://github.com/JoJohanse/hermes-kairos)** — a proactive-conversation runtime: an agent that *starts* conversations instead of only answering
   `TypeScript · Node.js · zero runtime deps · vitest`
   Ships as a native [hermes-agent](https://github.com/NousResearch/hermes-agent) plugin: a two-stage gate (guardrails → deterministic score → LLM with SKIP veto) and an emotion engine coupled to conversation events decide *when* the agent should reach out first. Bilingual README (EN / 中文).
@@ -52,6 +55,7 @@
 
 | Project | In one line | Language |
 | --- | --- | --- |
+| [agent-time-estimate](https://github.com/JoJohanse/agent-time-estimate) | Estimate agent-hours (not person-days) for agent work: wall-clock P50/P90/P95 + token cost | Python |
 | [hermes-kairos](https://github.com/JoJohanse/hermes-kairos) | Proactive-conversation kernel + hermes-agent plugin: agents that start conversations first | TypeScript |
 | [EmoQunt](https://github.com/JoJohanse/EmoQunt) | All-in-one web quant platform: sentiment + backtest + factors + AI assistant | Python |
 | [VisionRouter](https://github.com/JoJohanse/VisionRouter) | An add-on "pair of eyes" for text-only models, cross-provider image-text proxy | JavaScript |
